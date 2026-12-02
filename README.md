@@ -21,6 +21,7 @@
 | [0118-pascals-triangle](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0120-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0137-single-number-ii) |
@@ -151,6 +152,7 @@
 | [0118-pascals-triangle](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0120-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0322-coin-change](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0416-partition-equal-subset-sum) |
