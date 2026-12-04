@@ -35,6 +35,7 @@
 | [0228-summary-ranges](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0228-summary-ranges) |
 | [0239-sliding-window-maximum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0260-single-number-iii) |
+| [0300-longest-increasing-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0347-top-k-frequent-elements) |
@@ -70,6 +71,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0069-sqrtx) |
+| [0300-longest-increasing-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1004-max-consecutive-ones-iii) |
@@ -162,6 +164,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0300-longest-increasing-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0416-partition-equal-subset-sum) |
@@ -692,4 +695,8 @@
 | [0583-delete-operation-for-two-strings](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
