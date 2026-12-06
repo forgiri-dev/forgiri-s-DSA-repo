@@ -63,6 +63,7 @@
 | [0994-rotting-oranges](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -142,6 +143,7 @@
 | [0721-accounts-merge](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0721-accounts-merge) |
 | [0796-rotate-string](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1021-remove-outermost-parentheses) |
+| [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -181,6 +183,7 @@
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0907-sum-of-subarray-minimums](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0931-minimum-falling-path-sum) |
+| [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -242,6 +245,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Stack
@@ -285,6 +289,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0455-assign-cookies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 ## Greedy
 |  |
 | ------- |
@@ -324,6 +329,7 @@
 | [0721-accounts-merge](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0846-hand-of-straights) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
