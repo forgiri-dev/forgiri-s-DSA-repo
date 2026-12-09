@@ -112,6 +112,7 @@
 | [0206-reverse-linked-list](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0326-power-of-three) |
+| [1106-parsing-a-boolean-expression](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1106-parsing-a-boolean-expression) |
 | [1922-count-good-numbers](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1922-count-good-numbers) |
 ## String
 |  |
@@ -147,6 +148,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1021-remove-outermost-parentheses) |
 | [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1092-shortest-common-supersequence) |
+| [1106-parsing-a-boolean-expression](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -274,6 +276,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1021-remove-outermost-parentheses) |
+| [1106-parsing-a-boolean-expression](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1106-parsing-a-boolean-expression) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/2104-sum-of-subarray-ranges) |
 ## Two Pointers
