@@ -64,6 +64,7 @@
 | [0994-rotting-oranges](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1043-partition-array-for-maximum-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -190,6 +191,7 @@
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0907-sum-of-subarray-minimums](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/0931-minimum-falling-path-sum) |
+| [1043-partition-array-for-maximum-sum](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/forgiri-dev/forgiri-s-DSA-repo/tree/master/1143-longest-common-subsequence) |
